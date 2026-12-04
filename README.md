@@ -10,9 +10,9 @@ Pisano Feedback Android SDK helps you collect surveys and user feedback in your 
 - The sample UI (buttons, forms) is **native**; the survey UI is **rendered by the SDK** after `PisanoSDK.show(...)` (your app does not build survey screens itself).
 - The form lets you try **View Mode** (Default / Bottom Sheet), **Dismiss on drag**, a custom title, customer fields and the **Automatic store review** switch. In debug builds it also shows the last result and event.
 
-SDK artifact used by this sample: **`co.pisano:feedback`** (version **2.0.0**, Maven Central)
+SDK artifact used by this sample: **`co.pisano:feedback`** (version **2.0.1**, Maven Central)
 
-Details: [RELEASE_NOTES_2.0.0.md](./RELEASE_NOTES_2.0.0.md)
+Details: [RELEASE_NOTES_2.0.1.md](./RELEASE_NOTES_2.0.1.md)
 
 Migrating from 1.x? See the [migration steps](./RELEASE_NOTES_2.0.0.md#upgrading-from-1x).
 
@@ -55,7 +55,7 @@ allprojects {
 
 ```gradle
 dependencies {
-    implementation 'co.pisano:feedback:2.0.0'
+    implementation 'co.pisano:feedback:2.0.1'
 }
 ```
 
