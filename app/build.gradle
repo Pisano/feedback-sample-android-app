@@ -7,10 +7,10 @@ import java.util.Properties
 
 android {
     namespace 'co.pisano.android.feedback'
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
-        applicationId "co.pisano.android.feedback"
+        applicationId "co.pisano.sample.android"
         minSdk 21
         targetSdk 34
         versionCode 1
